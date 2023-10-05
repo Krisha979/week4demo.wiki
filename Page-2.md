@@ -1,0 +1,1 @@
+![](https://github.com/Krisha979/week4demo/blob/e03d8ecb9b8c04566dd2c65f752888e88866ac1e/Wikiimg/wiki_img_1.jpg)
